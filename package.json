@@ -1,0 +1,21 @@
+{
+  "name": "shopsentinel-playwright-e2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mituldas1999/shopsentinel-playwright-e2.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mituldas1999/shopsentinel-playwright-e2/issues"
+  },
+  "homepage": "https://github.com/mituldas1999/shopsentinel-playwright-e2#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
